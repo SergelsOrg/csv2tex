@@ -91,7 +91,7 @@ dependencies {
     implementation("com.google.guava:guava:33.0.0-jre")
     implementation("org.apache.commons:commons-csv:1.10.0")
     implementation("org.apache.commons:commons-lang3:3.14.0")
-    implementation("commons-io:commons-io:2.15.1")
+    implementation("commons-io:commons-io:2.22.0")
 
     // ############################ Logging ###########################################
 
